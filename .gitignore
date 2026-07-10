@@ -1,19 +1,6 @@
-# Python
+dash/
 __pycache__/
-*.py[cod]
 .pytest_cache/
+*.pyc
 
-# Entorno virtual
-.venv/
-venv/
-
-# Streamlit
-.streamlit/
-
-# Sistema operativo / editor
 .DS_Store
-Thumbs.db
-.vscode/
-
-# Archivos temporales
-*.log
